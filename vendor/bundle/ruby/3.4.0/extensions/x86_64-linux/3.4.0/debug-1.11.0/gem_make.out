@@ -1,0 +1,26 @@
+current directory: /home/sandeep/demo/vendor/bundle/ruby/3.4.0/gems/debug-1.11.0/ext/debug
+/home/sandeep/.local/share/mise/installs/ruby/3.4.4/bin/ruby extconf.rb
+creating Makefile
+
+current directory: /home/sandeep/demo/vendor/bundle/ruby/3.4.0/gems/debug-1.11.0/ext/debug
+make DESTDIR\= sitearchdir\=./.gem.20251011-22790-dqja3d sitelibdir\=./.gem.20251011-22790-dqja3d clean
+
+current directory: /home/sandeep/demo/vendor/bundle/ruby/3.4.0/gems/debug-1.11.0/ext/debug
+make DESTDIR\= sitearchdir\=./.gem.20251011-22790-dqja3d sitelibdir\=./.gem.20251011-22790-dqja3d
+compiling debug.c
+compiling iseq_collector.c
+linking shared-object debug/debug.so
+
+current directory: /home/sandeep/demo/vendor/bundle/ruby/3.4.0/gems/debug-1.11.0/ext/debug
+make DESTDIR\= sitearchdir\=./.gem.20251011-22790-dqja3d sitelibdir\=./.gem.20251011-22790-dqja3d install
+make: Warning: File 'Makefile' has modification time 1.5 s in the future
+compiling debug.c
+compiling iseq_collector.c
+linking shared-object debug/debug.so
+/usr/bin/install -c -m 0755 debug.so ./.gem.20251011-22790-dqja3d/debug
+make: warning:  Clock skew detected.  Your build may be incomplete.
+
+current directory: /home/sandeep/demo/vendor/bundle/ruby/3.4.0/gems/debug-1.11.0/ext/debug
+make DESTDIR\= sitearchdir\=./.gem.20251011-22790-dqja3d sitelibdir\=./.gem.20251011-22790-dqja3d clean
+make: Warning: File 'Makefile' has modification time 1.1 s in the future
+make: warning:  Clock skew detected.  Your build may be incomplete.

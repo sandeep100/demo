@@ -1,0 +1,19 @@
+current directory: /home/sandeep/demo/vendor/bundle/ruby/3.2.0/gems/debug-1.11.0/ext/debug
+/home/sandeep/.rvm/rubies/ruby-3.2.1/bin/ruby -I /home/sandeep/.rvm/rubies/ruby-3.2.1/lib/ruby/3.2.0 extconf.rb
+creating Makefile
+
+current directory: /home/sandeep/demo/vendor/bundle/ruby/3.2.0/gems/debug-1.11.0/ext/debug
+make DESTDIR\= sitearchdir\=./.gem.20251011-20964-bto263 sitelibdir\=./.gem.20251011-20964-bto263 clean
+
+current directory: /home/sandeep/demo/vendor/bundle/ruby/3.2.0/gems/debug-1.11.0/ext/debug
+make DESTDIR\= sitearchdir\=./.gem.20251011-20964-bto263 sitelibdir\=./.gem.20251011-20964-bto263
+compiling debug.c
+compiling iseq_collector.c
+linking shared-object debug/debug.so
+
+current directory: /home/sandeep/demo/vendor/bundle/ruby/3.2.0/gems/debug-1.11.0/ext/debug
+make DESTDIR\= sitearchdir\=./.gem.20251011-20964-bto263 sitelibdir\=./.gem.20251011-20964-bto263 install
+/usr/bin/install -c -m 0755 debug.so ./.gem.20251011-20964-bto263/debug
+
+current directory: /home/sandeep/demo/vendor/bundle/ruby/3.2.0/gems/debug-1.11.0/ext/debug
+make DESTDIR\= sitearchdir\=./.gem.20251011-20964-bto263 sitelibdir\=./.gem.20251011-20964-bto263 clean

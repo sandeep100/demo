@@ -1,0 +1,18 @@
+current directory: /home/sandeep/demo/vendor/bundle/ruby/3.4.0/gems/bindex-0.8.1/ext/skiptrace
+/home/sandeep/.local/share/mise/installs/ruby/3.4.4/bin/ruby extconf.rb
+creating Makefile
+
+current directory: /home/sandeep/demo/vendor/bundle/ruby/3.4.0/gems/bindex-0.8.1/ext/skiptrace
+make DESTDIR\= sitearchdir\=./.gem.20251011-22790-jydm4o sitelibdir\=./.gem.20251011-22790-jydm4o clean
+
+current directory: /home/sandeep/demo/vendor/bundle/ruby/3.4.0/gems/bindex-0.8.1/ext/skiptrace
+make DESTDIR\= sitearchdir\=./.gem.20251011-22790-jydm4o sitelibdir\=./.gem.20251011-22790-jydm4o
+compiling cruby.c
+linking shared-object skiptrace/internal/cruby.so
+
+current directory: /home/sandeep/demo/vendor/bundle/ruby/3.4.0/gems/bindex-0.8.1/ext/skiptrace
+make DESTDIR\= sitearchdir\=./.gem.20251011-22790-jydm4o sitelibdir\=./.gem.20251011-22790-jydm4o install
+/usr/bin/install -c -m 0755 cruby.so ./.gem.20251011-22790-jydm4o/skiptrace/internal
+
+current directory: /home/sandeep/demo/vendor/bundle/ruby/3.4.0/gems/bindex-0.8.1/ext/skiptrace
+make DESTDIR\= sitearchdir\=./.gem.20251011-22790-jydm4o sitelibdir\=./.gem.20251011-22790-jydm4o clean
