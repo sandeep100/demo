@@ -1,0 +1,21 @@
+<p style="color: green"><%= notice %></p>
+
+<%= render @product %>
+
+<p>
+  <strong>Images:</strong>
+  <br>
+  <% if @product.images.attached? %>
+    <% @product.images.each do |image| %>
+      <%= image_tag image, class: "img-fluid rounded mb-2", size: "300x300" %>
+    <% end %>
+  <% else %>
+    <span class="text-muted">No images attached.</span>
+  <% end %>
+</p>
+
+<div class="d-flex gap-2 mt-3">
+  <%= button_to "Edit this product", edit_product_path(@product), method: :get, class: "btn btn-secondary" %>
+  <%= button_to "Back to products", products_path, method: :get, class: "btn btn-info" %>
+  <%= button_to "Destroy this product", @product, method: :delete, class: "btn btn-danger" %>
+</div>
